@@ -1,8 +1,8 @@
 **Submission Header:** Problem 2 – Illiquid Asset Valuation & Uncertainty Calibration
-**Candidate Name:** [Candidate Full Name]
-**Institution & Roll Identifier:** [College Name | Roll Number]
-**GitHub Repository Link:** [Public GitHub Repository URL]
-**Target Commit Hash:** [Exact 7-to-40 character Git SHA]
+**Candidate Name:** Tanguturu Jahnavi
+**Institution & Roll Identifier:** VIT-AP | 23BCE20330
+**GitHub Repository Link:** https://github.com/tanguturujahnavi/yubi-problem-2-illiquid-valuation
+**Target Commit Hash:** 8e5de629df36d7092f63fa9d5bbf1580a20302f4
 
 ## 1. Problem Definition
 Illiquid corporate bonds and structured credit instruments trade sporadically, leaving desks with stale, noisy, or missing price prints. Point valuations alone are operationally unsafe; risk and mark-to-market systems require mathematically calibrated prediction intervals whose width reflects trade staleness, comparable density, and credit regime uncertainty.
